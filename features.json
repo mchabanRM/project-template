@@ -1,0 +1,39 @@
+{
+  "project": "[PROJECT_NAME]",
+  "version": "0.1.0",
+  "features": [
+    {
+      "id": "F001",
+      "category": "setup",
+      "name": "Project Initialization",
+      "description": "Set up the basic project structure and dependencies",
+      "priority": 1,
+      "steps": [
+        "Create project directory structure",
+        "Initialize package manager and install dependencies",
+        "Set up configuration files",
+        "Verify the project builds and runs"
+      ],
+      "passes": false
+    },
+    {
+      "id": "F002",
+      "category": "functional",
+      "name": "[First Feature Name]",
+      "description": "[Describe what this feature does]",
+      "priority": 2,
+      "steps": [
+        "[Step 1 - a concrete, verifiable action]",
+        "[Step 2]",
+        "[Step 3]"
+      ],
+      "passes": false
+    }
+  ],
+  "metadata": {
+    "lastUpdated": "[DATE]",
+    "totalFeatures": 2,
+    "completedFeatures": 0,
+    "source": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents"
+  }
+}
